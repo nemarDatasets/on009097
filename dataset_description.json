@@ -17,12 +17,13 @@
     "Eroglu G. et al. (2021). A mobile app that uses neurofeedback and multisensory learning methods improves reading abilities in dyslexia: A pilot study. Applied Neuropsychology: Child. doi:10.1080/21622965.2021.1908897"
   ],
   "HowToAcknowledge": "Please cite the accompanying data paper.",
-  "DatasetDOI": "doi:10.18112/openneuro.ds009097.v1.0.0",
+  "DatasetDOI": "10.82901/nemar.on009097",
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds009097.v1.0.0",
       "URL": "https://openneuro.org/datasets/ds009097/versions/1.0.0",
       "Version": "1.0.0"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
