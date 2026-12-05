@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-state EEG of children with developmental dyslexia before and after 60 sessions of Auto Train Brain neurofeedback and multisensory learning",
-  "description": "Resting-state, eyes-closed EEG recorded with a 14-channel EMOTIV EPOC+ system from children aged 7-10 years with developmental dyslexia. Recordings were made before and after 60 sessions of Auto Train Brain, which combines theta-suppression neurofeedback with phoneme-grapheme multisensory learning. The dataset consists of de-identified raw EDF files and a harmonized derivative that applies an identical preprocessing pipeline to both sessions, so pre/post comparisons are valid.",
-  "methods_description": "Eyes-closed resting-state EEG of approximately 2 minutes was recorded with an EMOTIV EPOC+ headset and EMOTIV PRO software. The 14 channels follow 10-20 positions, with internal sampling at 2048 Hz and on-device down-sampling to 128 Hz. Recordings were made before the first and after the 60th neurofeedback session. The intervention was about 20 minutes per session, 3 sessions per week. Files were de-identified, and a harmonized derivative was produced with an autoreject-based pipeline.",
+  "description": "Resting-state EEG recordings from children with developmental dyslexia, collected before and after 60 sessions of Auto Train Brain, a 14-channel theta-suppression neurofeedback and phoneme-grapheme multisensory learning intervention. The dataset includes eyes-closed recordings from 15 children acquired with an EMOTIV EPOC+ headset, with pre- and post-intervention sessions. A harmonized derivative is provided so both sessions share an identical preprocessing pipeline for comparison.",
+  "methods_description": "Eyes-closed resting-state EEG (approx. 2 min) was recorded with an EMOTIV EPOC+ (14 channels, 10-20 positions, internal sampling 2048 Hz, down-sampled to 128 Hz) before the first and after the 60th neurofeedback session. The intervention consisted of theta-suppression neurofeedback followed by multisensory phoneme-grapheme learning, about 20 min per session, 3 sessions per week. Files were de-identified, and a harmonized derivative applied an identical pipeline with autoreject to both sessions.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -90,5 +90,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0061a34a5231482b6a115dd57c47a8edda400dff19dfab540b2851709a263e5e"
+  "source_hash": "ce2a7332da752a38775eacfb0bbed96aa3aaf0841f0d873c9a72b805c77f979e"
 }
