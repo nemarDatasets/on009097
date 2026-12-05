@@ -1,0 +1,11 @@
+{
+  "group": {
+    "Description": "Diagnostic group",
+    "Levels": {
+      "dyslexia": "Developmental dyslexia (DSM-5)"
+    }
+  },
+  "sessions_available": {
+    "Description": "Sessions available for this participant (pre = before first, post = after 60th neurofeedback session)"
+  }
+}

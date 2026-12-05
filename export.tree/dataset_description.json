@@ -1,0 +1,21 @@
+{
+    "Name": "Resting-state EEG of children with developmental dyslexia before and after 60 sessions of Auto Train Brain neurofeedback and multisensory learning",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+        "Günet Eroğlu"
+    ],
+    "EthicsApprovals": [
+        "Yeditepe University Clinical Research Ethics Committee, approval no. 71146310-511.06, 2 November 2018; registered with the Turkish Medicines and Medical Devices Agency (TITCK)"
+    ],
+    "Funding": [
+        "TUBITAK, project no. 2170172"
+    ],
+    "ReferencesAndLinks": [
+        "Eroglu G. et al. (2020). Changes in EEG complexity with neurofeedback and multi-sensory learning in children with dyslexia: A multiscale entropy analysis. Applied Neuropsychology: Child. doi:10.1080/21622965.2020.1772794",
+        "Eroglu G. et al. (2021). A mobile app that uses neurofeedback and multisensory learning methods improves reading abilities in dyslexia: A pilot study. Applied Neuropsychology: Child. doi:10.1080/21622965.2021.1908897"
+    ],
+    "HowToAcknowledge": "Please cite the accompanying data paper.",
+    "DatasetDOI": "doi:10.18112/openneuro.ds009097.v1.0.0"
+}
