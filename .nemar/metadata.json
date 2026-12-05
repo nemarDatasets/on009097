@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-state EEG of children with developmental dyslexia before and after 60 sessions of Auto Train Brain neurofeedback and multisensory learning",
+  "description": "Resting-state, eyes-closed EEG recorded with a 14-channel EMOTIV EPOC+ system from children aged 7-10 years with developmental dyslexia. Recordings were made before and after 60 sessions of Auto Train Brain, which combines theta-suppression neurofeedback with phoneme-grapheme multisensory learning. The dataset consists of de-identified raw EDF files and a harmonized derivative that applies an identical preprocessing pipeline to both sessions, so pre/post comparisons are valid.",
+  "methods_description": "Eyes-closed resting-state EEG of approximately 2 minutes was recorded with an EMOTIV EPOC+ headset and EMOTIV PRO software. The 14 channels follow 10-20 positions, with internal sampling at 2048 Hz and on-device down-sampling to 128 Hz. Recordings were made before the first and after the 60th neurofeedback session. The intervention was about 20 minutes per session, 3 sessions per week. Files were de-identified, and a harmonized derivative was produced with an autoreject-based pipeline.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -14,6 +16,30 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Dyslexia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004410"
+    },
+    {
+      "term": "Neurofeedback",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "multisensory learning"
+    },
+    {
+      "term": "children"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009097.v1.0.0",
@@ -48,12 +74,12 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "33.08 MB (60 files)"
   ],
   "formats": [
     ".edf",
@@ -63,32 +89,6 @@
     ".py",
     ".tsv",
     ".yml"
-  ],
-  "description": "Resting-state, eyes-closed EEG recorded with a 14-channel EMOTIV EPOC+ system from children aged 7-10 with developmental dyslexia. Recordings were made before and after 60 sessions of Auto Train Brain, which combines theta-suppression neurofeedback with phoneme-grapheme multisensory learning. The dataset includes de-identified raw EDF files and a harmonized derivative pipeline for equal-length pre/post comparison.",
-  "methods_description": "Eyes-closed resting-state EEG (about 2 min) was recorded with an EMOTIV EPOC+ and EMOTIV PRO software. It used 14 channels at 10-20 positions, 2048 Hz internal sampling, and on-device down-sampling to 128 Hz. Sessions were recorded before the first and after the 60th neurofeedback session (about 20 min per session, 3 sessions per week). Pre-session files were exported with DC offset removed, while post-session files were unprocessed. A harmonized derivative applied an identical pipeline to both sessions.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Dyslexia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004410"
-    },
-    {
-      "term": "Neurofeedback",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "multisensory learning"
-    },
-    {
-      "term": "children"
-    }
   ],
   "source_hash": "0061a34a5231482b6a115dd57c47a8edda400dff19dfab540b2851709a263e5e"
 }
