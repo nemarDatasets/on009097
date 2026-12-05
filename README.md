@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on009097-blue)](https://doi.org/10.82901/nemar.on009097)
+
 Resting-state EEG of children with developmental dyslexia before and after 60 sessions of Auto Train Brain neurofeedback
 =======================================================================================================================
 
